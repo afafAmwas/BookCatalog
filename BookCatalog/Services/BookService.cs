@@ -108,8 +108,8 @@ public class BookService
         }
 
         return _books
-            .Where(b => b.Title.Contains(keyword, StringComparison.OrdinalIgnoreCase)) // (2)
-            .OrderBy(b => b.Price)                                                    // (1)
+            .Where(b => b.Title.Contains(keyword, StringComparison.OrdinalIgnoreCase)) 
+            .OrderBy(b => b.Price)                                                    
             .ToList();
     }
 

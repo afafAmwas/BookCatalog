@@ -18,11 +18,11 @@ public class BookDto
     [StringLength(50, ErrorMessage = "Genre cannot exceed 50 characters.")]
     public string Genre { get; set; } = "";
 
-    [Required] // should be removed? because its non-nullable in Book model
+    [Required] 
     [Range(1450, 2025, ErrorMessage = "Published year must be between 1450 and 2025.")]
     public int PublishedYear { get; set; }
 
-    [Required]// should be removed? because its non-nullable in Book model
+    [Required]
     [Range(0.01, double.MaxValue, ErrorMessage = "Price must be a positive value.")]
     public decimal Price { get; set; }
     

@@ -13,7 +13,6 @@ public static class UserStore
     public static AppUser? Find(string username) =>
         Users.FirstOrDefault(u => u.Username.Equals(username, StringComparison.OrdinalIgnoreCase));
 
-    //verifying the login attempt
     public static bool CheckPassword(AppUser user, string password) =>
         BCrypt.Net.BCrypt.Verify(password, user.PasswordHash);
 }
