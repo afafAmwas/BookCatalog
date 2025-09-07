@@ -20,8 +20,10 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-builder.Services.AddSingleton<BookService>(); 
-builder.Services.AddSingleton<TokenService>(); 
+builder.Services.AddSingleton<BookService>();
+builder.Services.AddSingleton<TokenService>();
+builder.Services.AddSingleton<UserListsService>();
+builder.Services.AddSingleton<BorrowService>(); 
 
 var jwt = builder.Configuration.GetSection("Jwt");
 var signingKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwt["Key"]!));
